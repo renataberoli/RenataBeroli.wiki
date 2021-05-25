@@ -1,7 +1,4 @@
 Vincet is a fintech that helps customers fix their debts.
-
-## The project Vicent
-
 [https://vincet.com.br/](https://vincet.com.br/)
 
 This project is a freelance work where I did:
@@ -62,14 +59,13 @@ service.
 ## Sketches
 
 I usually start the design process with low fidelity wireframes. This is the way I iterate through many design options quickly. In his case, I opted for online sketches to accelerate the process of delivery.
-
-https://s3.us-west-2.amazonaws.com/secure.notion-static.com/50858234-058e-407a-8757-483dd4557632/Screenshot_2020-10-29_at_1.46.14_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T084920Z&X-Amz-Expires=86400&X-Amz-Signature=f3f39492fc5a0f0673cb721c715d37bc02aa74f7e03b723d4ae6ebbcbbfd9b0b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2020-10-29_at_1.46.14_PM.png%22
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/50858234-058e-407a-8757-483dd4557632/Screenshot_2020-10-29_at_1.46.14_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T084920Z&X-Amz-Expires=86400&X-Amz-Signature=f3f39492fc5a0f0673cb721c715d37bc02aa74f7e03b723d4ae6ebbcbbfd9b0b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2020-10-29_at_1.46.14_PM.png%22)
 
 ## Wireframes
 
 After the validation and approval of the sketches above, I started to do the high fidelity wireframes using Adobe Xd.
 
-https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7ce8bea7-c902-49a6-ba4b-43b4c6c7c133/Screenshot_2020-10-29_at_1.47.28_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T084942Z&X-Amz-Expires=86400&X-Amz-Signature=41c6bb28b6404a860aef671f28e0c58bc007e08be51661e0a5c70dba39264067&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2020-10-29_at_1.47.28_PM.png%22
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7ce8bea7-c902-49a6-ba4b-43b4c6c7c133/Screenshot_2020-10-29_at_1.47.28_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T084942Z&X-Amz-Expires=86400&X-Amz-Signature=41c6bb28b6404a860aef671f28e0c58bc007e08be51661e0a5c70dba39264067&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2020-10-29_at_1.47.28_PM.png%22)
 
 ## UI Design
 
