@@ -55,3 +55,17 @@
 ![Schedule page wireframe](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8d8e06ad-10f5-482c-a31e-65eecb5dee1a/shedule.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T100206Z&X-Amz-Expires=86400&X-Amz-Signature=ca0020e367ef8313e0845f6bf5721f55b2a375a06c60c9929cf21e3352c988df&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22shedule.png%22)
 
 ![Schedule page wireframe](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c5a560c2-3e45-40db-bec1-cbfe2358ea78/shedule-_new_schedule.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T100208Z&X-Amz-Expires=86400&X-Amz-Signature=c809cf25222f856e6da84ceddf4b8f9a37f53a9fa421d1b1332534e3a39edd18&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22shedule-_new_schedule.png%22)
+
+I tried to do a clean and practical interface without distraction or confusion caused by many pieces of information.
+
+I chose to change the orientation of the cards to make better use of the screen space and decrease the vertical scrolling that existed on small screens. It is also useful when the information present in them is relevant in a context where vertical scrolling cannot be avoided (e.g. very long form).
+
+The purple and the orange are institutional colours. 
+
+## Some personal results
+
+**What have I learned from this project?**
+
+- I improved my experience using  Figma to design the UI templates;
+- I learned about the necessities of small business and universities to process pipelines outside of a cloud environment;
+- I was exposed to a process of simplification of naturally complex data engendering activities.
