@@ -1,3 +1,5 @@
+> On the right sidebar you can see the pages of projects 😊 👉🏻
+
 ![About my career photo](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/94f46898-b1b7-4cf4-8194-c8b7bb8ff4c6/Screenshot_2021-05-22_at_7.20.32_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T082214Z&X-Amz-Expires=86400&X-Amz-Signature=3d27a093c6189c4a6db6e505a6c707e90343a389f167fb8a8dbb49996abe873e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2021-05-22_at_7.20.32_PM.png%22)
 
 ![Roles that I worked image](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6ea8b781-843f-405a-862e-53339004caf2/Screenshot_2021-05-22_at_7.20.38_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T082218Z&X-Amz-Expires=86400&X-Amz-Signature=f74ec5aa91f3b178cc194efd493c519ead17a94099a9d950db3351605200453a&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2021-05-22_at_7.20.38_PM.png%22)
@@ -9,5 +11,3 @@
 ![BiomeHub timeline of projects](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/096d22a6-09d5-411b-898d-f7dc78fc5a75/Screenshot_2021-05-22_at_7.20.53_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T082227Z&X-Amz-Expires=86400&X-Amz-Signature=5d73923805daa08b5b55346fe5ed15a71ff5b96c01cdf38bd7a67a9060523c4d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2021-05-22_at_7.20.53_PM.png%22)
 
 ![Freelancer projects](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b64d6bdc-b956-4a5b-aaa9-fa9371dc386a/Screenshot_2021-05-22_at_7.20.58_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T082230Z&X-Amz-Expires=86400&X-Amz-Signature=aa290c9b1ddb33617a2ff9a648d43e743160d87fc629acade2da64acddfc6777&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2021-05-22_at_7.20.58_PM.png%22)
-
-> On the right sidebar you can see the pages of projects 😊 👉🏻
