@@ -1,4 +1,4 @@
-> On the right sidebar you can see the pages of projects 😊 👉🏻
+> On the right sidebar you can see the pages of the projects 😊 👉🏻
 
 ![About my career photo](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/94f46898-b1b7-4cf4-8194-c8b7bb8ff4c6/Screenshot_2021-05-22_at_7.20.32_PM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210525%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210525T082214Z&X-Amz-Expires=86400&X-Amz-Signature=3d27a093c6189c4a6db6e505a6c707e90343a389f167fb8a8dbb49996abe873e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screenshot_2021-05-22_at_7.20.32_PM.png%22)
 
