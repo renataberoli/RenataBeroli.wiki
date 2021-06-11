@@ -9,5 +9,3 @@
 ![Neoprospecta timeline of projects](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/a4.png?raw=true)
 
 ![BiomeHub timeline of projects](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/a5.png?raw=true)
-
-![Freelancer projects](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/a6.png?raw=true)
