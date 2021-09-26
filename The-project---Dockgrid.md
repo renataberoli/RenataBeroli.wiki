@@ -1,20 +1,20 @@
 ![dockgrid logo](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/Dockgrid_logo.png?raw=true)
 > Dockgrid is an easy-to-use data analysis orchestration tool for distributed computing.
 
-### Context
+## Context
 I've been invited to participate in the project to understand how we can improve the beta version of the service that 
 had been released. The first objective of the service is to create a simple and effective environment for small 
 companies, universities, and bioinformaticians to run their pipelines from their machines without a lot of 
 configuration or cloud. 
 
-### The Process
+## The Process
 I use the fundamentals of Design Thinking to build all new processes or ideas. 
 
 ![Design Thinking process](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/Design%20Thinking%20process.png?raw=true)
 
-## Empathise
+### Empathise
 
-### Research
+#### Research
 I like to begin with desk research to understand the entire environment about the subject of focus. While I do this desk
 research, I make a CSD (Certainties, Suppositions, and Doubts) Matrix. It’s a technique that you can use to define the
 scope of some new challenge, and I like to use it before interviews to understand clearly what is the minimum I need 
@@ -41,7 +41,7 @@ audience and what could do better.
 
 ##Ideate
 
-## Sketch
+#### Sketch
 After defining the information I create a sketch to start a create the solution. The sketch is a quick way to put ideas 
 on the paper and test with the stakeholders. 
 
@@ -50,11 +50,11 @@ on the paper and test with the stakeholders.
 
 ##Prototype
 
-## Design System
+#### Design System
 The beta version was built only using the Bootstrap default components and colors. In this new version, the stakeholders
 wish to create a personality for the brand, so I worked on an initial design system for the project. 
 
-## Design decisions
+#### Design decisions
 An interface without distraction or confusion caused by many pieces of information is one of the attention points I 
 noticed in the initial research. 
 
@@ -67,7 +67,7 @@ I chose to change the orientation of the cards to make better use of the screen 
 scrolling that existed on small screens. This pattern is also good in mobile interfaces because we could use these 
 items like labels on the side.
 
-## Solution
+#### Solution
 The solution is born by clean and ease-to-use interfaces with only the essentials. Reach simplicity without loose the 
 many features that make the system a strong tool is the main goal I had. Some 'help text' was added to help the initial 
 user to achieve your tasks as well. 
