@@ -12,7 +12,7 @@ I use the fundamentals of Design Thinking to build all new processes or ideas.
 
 ![Design Thinking process](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/Design%20Thinking%20process.png?raw=true)
 
-### Empathise
+## Empathise
 
 #### Research
 I like to begin with desk research to understand the entire environment about the subject of focus. While I do this desk
@@ -39,7 +39,7 @@ audience and what could do better.
 - [https://github.com/features/actions](https://github.com/features/actions)
 
 
-##Ideate
+## Ideate
 
 #### Sketch
 After defining the information I create a sketch to start a create the solution. The sketch is a quick way to put ideas 
@@ -48,7 +48,7 @@ on the paper and test with the stakeholders.
 ![Sketch pages image](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/Sketch%20pages%20images.png?raw=true)
 
 
-##Prototype
+## Prototype
 
 #### Design System
 The beta version was built only using the Bootstrap default components and colors. In this new version, the stakeholders
