@@ -28,7 +28,7 @@ like Target audience, User's pains, User's goals, and Competitors.
 
 ![Audience,Pain and Goal board](https://github.com/RenataBeroli/RenataBeroli/blob/main/Images/Audience,%20Pain%20and%20Goal%20board.png?raw=true)
 
-**Competitors Analysis**
+#### Competitors Analysis
 I identified the companies that have the closest services to analyze your features, how they talk with your target 
 audience and what could do better.
 
